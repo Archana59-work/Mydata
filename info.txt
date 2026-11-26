@@ -1,0 +1,8 @@
+GitHub is a web-based platform built around Git that enables version control, collaboration, and project management for software development teams.
+
+git version 
+
+Git performs version control by tracking and managing code changes.
+GitHub hosts Git repositories and provides collaboration tools.
+Supports team collaboration, code reviews, and remote contributions.
+Offers free and paid plans for individuals and organizations.
